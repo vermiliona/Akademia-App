@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "skills": {
+    "analysis-artifacts": {
+      "source": "warpdotdev/oz-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/analysis-artifacts/SKILL.md",
+      "computedHash": "ff2234e443813548dc8eec1367f5f2c8779711a8995b7536b873b3e6c42bcf56"
+    },
+    "ci-fix": {
+      "source": "warpdotdev/oz-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/ci-fix/SKILL.md",
+      "computedHash": "5b530f8f17d4066ebe2d981efef16b05ee444d1cc8ce1b3f519650a1699048f3"
+    },
+    "create-pull-request": {
+      "source": "warpdotdev/oz-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/create-pull-request/SKILL.md",
+      "computedHash": "d1b1af0e710d9acfa271731df6d002cf1442a39aab55ce13e29cb1566ef0a416"
+    },
+    "dbt-model-index": {
+      "source": "warpdotdev/oz-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/dbt-model-index/SKILL.md",
+      "computedHash": "8d89d5ad1b9c0a81ecb2c575f16f57120cd6192155c0e1b26053d7f12f35c530"
+    },
+    "docs-update": {
+      "source": "warpdotdev/oz-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/docs-update/SKILL.md",
+      "computedHash": "bc21310f5c88b5be2bdda4fe14e69981342e6fd501dab817b301b8979c60f052"
+    },
+    "github-bug-report-triage": {
+      "source": "warpdotdev/oz-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/github-bug-report-triage/SKILL.md",
+      "computedHash": "9ba1fdc5d7e56e5775e40c9b5db5404840fc04dbbcc196b4f560c75d594bf3fa"
+    },
+    "github-issue-dedupe": {
+      "source": "warpdotdev/oz-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/github-issue-dedupe/SKILL.md",
+      "computedHash": "fdea445d35daaac8239a51dcc9009cc24ac6939b7b14a00165682191b4bd476e"
+    },
+    "mcp-builder": {
+      "source": "warpdotdev/oz-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/mcp-builder/SKILL.md",
+      "computedHash": "5fa99cdd6b474fb102fa73ce6f5f2fffd1fdc380c221ee38a82b4a6b12113f16"
+    },
+    "scheduler": {
+      "source": "warpdotdev/oz-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/scheduler/SKILL.md",
+      "computedHash": "335fc57b571349cec9255ca12fc28fe9b6185d1c989a7d042665c8a6ae8cb563"
+    },
+    "seo-aeo-audit": {
+      "source": "warpdotdev/oz-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/seo-aeo-audit/SKILL.md",
+      "computedHash": "56caca669dcdfc3dc5ff3d292afac44d10e9d1c859ad88b0ec88c8d7965707bc"
+    },
+    "slack-qa-investigate": {
+      "source": "warpdotdev/oz-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/slack-qa-investigate/SKILL.md",
+      "computedHash": "3faaae4c1ae00c6da29986a034ea554519f6b82c52f7231c63b69c84893910a1"
+    },
+    "terraform-style-check": {
+      "source": "warpdotdev/oz-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/terraform-style-check/SKILL.md",
+      "computedHash": "ba3546119fe9fa584fcc3b43acae8b577c5a22796c0daa818d0be4c9581cb819"
+    },
+    "web-accessibility-audit": {
+      "source": "warpdotdev/oz-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/web-accessibility-audit/SKILL.md",
+      "computedHash": "f2a9648c79c3316f952edd2b00fe39d6a563ab2f085a22a4dedf43bd8af5c6e5"
+    },
+    "web-performance-audit": {
+      "source": "warpdotdev/oz-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/web-performance-audit/SKILL.md",
+      "computedHash": "354e76d8dd6695f759a6be195859240778bcbfe59c5798edc182c4f809d97555"
+    },
+    "webapp-testing": {
+      "source": "warpdotdev/oz-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/webapp-testing/SKILL.md",
+      "computedHash": "5d464cd15d4a6ae4ffae64adfb34b441a82ca1b7f74154c8af607b838ddb8c92"
+    }
+  }
+}

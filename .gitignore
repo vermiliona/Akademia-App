@@ -1,0 +1,8 @@
+.codex/
+.agents/
+Akademia/.claude/
+
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
